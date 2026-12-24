@@ -1,0 +1,19 @@
+{
+    "name": "Hesh Certificate",
+    "description": "test NFT by hesh certificate",
+    "image": "https://violet-patient-pony-865.mypinata.cloud/ipfs/bafybeicv4yy6fqqhffp454s3qknmc2zwpjaxrwoax7mtquyc2ss65xt5bm",
+    "attributes": [
+        {
+        "trait_type": "level",
+        "value": "beginner"
+        },
+        {
+        "trait_type": "category",
+        "value": "web3"
+        },
+        {
+        "trait_type": "language",
+        "value": "solidity"
+        }
+    ]
+}
